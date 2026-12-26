@@ -1,0 +1,80 @@
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+  gap: 60px;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.eyebrow {
+  color: #754C3C;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 {
+  font-family: Georgia, serif;
+  font-size: 76px;
+  font-weight: normal;
+  line-height: 1.05;
+  color: #34271F;
+}
+
+.hero-content h1 span {
+  font-style: italic;
+  color: #754C3C;
+}
+
+.hero-description {
+  color: #756456;
+  line-height: 1.8;
+  margin: 25px 0;
+  max-width: 380px;
+}
+
+.hero-button {
+  background: #754C3C;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 28px;
+  cursor: pointer;
+}
+
+.hero-visual {
+  width: 350px;
+}
+
+.photo-strip {
+  background: #E3D4BD;
+  padding: 18px;
+  text-align: center;
+  transform: rotate(3deg);
+  box-shadow: 0 15px 35px rgba(50, 35, 25, 0.15);
+}
+
+.photo-strip p {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #754C3C;
+  margin: 10px 0;
+}
+
+.photo-frame {
+  height: 115px;
+  margin: 10px 0;
+  background: #B6A28B;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #F4EBDD;
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
