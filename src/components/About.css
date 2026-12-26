@@ -1,0 +1,63 @@
+
+.about {
+  padding: 100px 80px;
+  text-align: center;
+  background-color: #EDE1D0;
+}
+
+.about-label {
+  color: #754C3C;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.about h2 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-weight: normal;
+  color: #34271F;
+  margin-bottom: 20px;
+}
+
+.about h2 span {
+  color: #754C3C;
+  font-style: italic;
+}
+
+.about-description {
+  max-width: 550px;
+  margin: 0 auto 50px;
+  color: #756456;
+  line-height: 1.8;
+}
+
+.about-features {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.about-feature {
+  flex: 1;
+  max-width: 280px;
+  padding: 30px 25px;
+  background-color: #F4EBDD;
+  border: 1px solid #D8C7B2;
+  border-radius: 8px;
+}
+
+.about-feature h3 {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: normal;
+  color: #34271F;
+  margin-bottom: 12px;
+}
+
+.about-feature p {
+  color: #756456;
+  font-size: 14px;
+  line-height: 1.7;
+}
