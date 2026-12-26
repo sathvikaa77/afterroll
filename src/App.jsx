@@ -1,8 +1,11 @@
+import Navbar from './components/Navbar'
+
+
 function App() {
   return (
     <div>
-      <h1>AFTERROLL</h1>
-      <p>Your moments, captured on film.</p>
+      <Navbar/>
+      
     </div>
   )
 }

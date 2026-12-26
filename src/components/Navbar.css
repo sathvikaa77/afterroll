@@ -1,0 +1,35 @@
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 25px 60px;
+  background-color: #F4EBDD;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: bold;
+  color: #34271F;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #57483C;
+  font-size: 14px;
+}
+
+.nav-links a:last-child {
+  background-color: #754C3C;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 30px;
+}
